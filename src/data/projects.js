@@ -20,7 +20,7 @@ export const projects = [
       "A full-stack rental platform built solo, covering the entire tenant–landlord lifecycle end to end: browsing, applying, negotiating, signing a lease, and paying rent. Every route is locked down by ownership-scoped authorization, with Stripe handling rent payments via signature-verified webhooks. Built with Rails 8.1 and Hotwire.",
     meta: "2026 · Full-Stack · Rails 8.1 · Stripe · Hotwire",
     image: "/projects/safee-nest.png",
-    link: "https://safenest.anphung.dev/",
+    link: "",
   },
   {
     no: "No. 03",
@@ -31,6 +31,6 @@ export const projects = [
         "A full-stack AI Q&A tool that lets users upload documents and get answers grounded in their own content instead of generic LLM guesses. The core is a RAG pipeline: chunking, embedding, and vector retrieval feeding OpenAI for grounded responses. Built with FastAPI, Pinecone, and a React/TypeScript frontend.",
     meta: "2025 · Full-Stack · FastAPI · React · Pinecone",
     image: "/projects/ragnote-ai.png",
-    link: "https://ragnote.anphung.dev/",
+    link: "https://github.com/anthu2708/ragNote",
   },
 ];
