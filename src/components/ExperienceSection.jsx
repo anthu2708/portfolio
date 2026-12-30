@@ -14,11 +14,11 @@ const experiences = [
   {
     role: "Undergraduate Teaching Assistant",
     company: "University of British Columbia",
-    period: "Sep 2025 – Dec 2025",
+    period: "Sep 2025 – Present",
     location: "Vancouver, BC",
     bullets: [
-      "Assisted in teaching MATH to over 100 students, leading tutorials and clarifying core calculus concepts.",
-      "Coordinated with instructors to align assessments and provide feedback, improving student support.",
+      "Lead weekly lab sections and office hours for UBC's introductory programming course, teaching test-first design, recursion, and systematic debugging.",
+      "Lead weekly Calculus tutorials for 100+ students and coordinate with instructors on assessment alignment.",
     ],
   },
   {
@@ -27,7 +27,7 @@ const experiences = [
     period: "May 2024 – Aug 2024",
     location: "Hanoi, Vietnam",
     bullets: [
-      "Optimized PostgreSQL queries and redesigned schemas for 700+ administrative units, reducing query response time by ~30%.",
+      "Optimized PostgreSQL queries and redesigned schemas for 5,000+ tenants, reducing query response time by ~30%.",
       "Automated backend data extraction and reporting workflows in C++, reducing repetitive manual reporting across departments.",
       "Debugged backend defects by tracing data flow and contributing maintainable fixes across database and service-layer components.",
     ],

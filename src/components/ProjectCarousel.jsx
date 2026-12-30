@@ -119,7 +119,7 @@ export default function ProjectCarousel({ medallionShape = "rect", showCatalogNu
               rel="noreferrer"
               className="w-fit border-b border-[#c8cad0]/35 font-mono text-xs tracking-[.08em] text-[#c8cad0] no-underline hover:border-[#f0f1f3]/70 hover:text-[#f0f1f3]"
             >
-              Visit site ↗
+              View code ↗
             </a>
           )}
         </div>
